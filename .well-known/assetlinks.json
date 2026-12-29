@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.alaajp.quran",
+      "sha256_cert_fingerprints": [
+        "4A:EA:2B:DD:FC:C6:5E:08:25:0E:66:65:83:07:8C:59:B9:6F:57:FE:5B:BC:C2:9D:09:C0:8B:CF:CE:B2:64:66"
+      ]
+    }
+  }
+]

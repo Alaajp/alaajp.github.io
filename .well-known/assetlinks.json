@@ -5,7 +5,10 @@
       "namespace": "android_app",
       "package_name": "io.github.alaajp.quran",
       "sha256_cert_fingerprints": [
-        "4A:EA:2B:DD:FC:C6:5E:08:25:0E:66:65:83:07:8C:59:B9:6F:57:FE:5B:BC:C2:9D:09:C0:8B:CF:CE:B2:64:66"
+        "4A:EA:2B:DD:FC:C6:5E:08:25:0E:66:65:83:07:8C:59:B9:6F:57:FE:5B:BC:C2:9D:09:C0:8B:CF:CE:B2:64:66",
+        "B8:52:B5:65:22:D1:CC:B7:BF:C8:C6:6B:A2:A5:1A:89:E5:BD:AF:E6:DE:E4:8F:11:59:75:5E:C8:0E:C8:EA:2D",
+        "E5:8D:68:A3:83:53:D4:E3:5C:2F:BB:49:FF:82:20:1F:37:12:DC:E2:72:12:DC:02:BC:8B:BC:7E:EC:B5:6E:92",
+        "80:DE:48:FC:7D:60:F0:47:EE:ED:C3:14:7D:B2:FC:6A:17:EB:3F:2E:02:44:78:80:1E:4E:8B:81:36:DC:65:CD"
       ]
     }
   }
